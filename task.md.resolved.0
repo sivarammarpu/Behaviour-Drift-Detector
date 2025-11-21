@@ -1,0 +1,30 @@
+# Behaviour Drift Detector - Task List
+
+- [ ] **Project Initialization** <!-- id: 0 -->
+    - [ ] Create file and folder structure <!-- id: 1 -->
+    - [ ] Create core documentation (README, PRIVACY, ETHICS, SECURITY) <!-- id: 2 -->
+- [ ] **Planning Phase** <!-- id: 3 -->
+    - [ ] Create `docs/roadmap.md` with 12-week plan <!-- id: 4 -->
+- [ ] **Data Layer** <!-- id: 5 -->
+    - [ ] Define data schema (`src/data/schema.yaml`) <!-- id: 6 -->
+    - [ ] Implement synthetic data generator (`src/data/synthetic_generator.py`) <!-- id: 7 -->
+    - [ ] Implement anonymizer (`src/data/anonymizer.py`) <!-- id: 8 -->
+- [ ] **Feature Extraction** <!-- id: 9 -->
+    - [ ] Implement text feature extraction (`src/features/text_features.py`) <!-- id: 10 -->
+    - [ ] Implement activity feature extraction (`src/features/activity_features.py`) <!-- id: 11 -->
+- [ ] **Modeling** <!-- id: 12 -->
+    - [ ] Create baseline embedding model (`src/models/baseline/`) <!-- id: 13 -->
+    - [ ] Implement temporal drift detector (`src/models/temporal_transformer.py`) <!-- id: 14 -->
+- [ ] **API & Backend** <!-- id: 15 -->
+    - [ ] Setup FastAPI server (`api/server/app.py`) <!-- id: 16 -->
+    - [ ] Implement consent middleware (`api/server/middleware/consent_guard.py`) <!-- id: 17 -->
+    - [ ] Create ingestion and drift endpoints <!-- id: 18 -->
+- [ ] **Web Dashboard** <!-- id: 19 -->
+    - [ ] Initialize React app (`web-dashboard/`) <!-- id: 20 -->
+    - [ ] Create Dashboard and EvidenceViewer components <!-- id: 21 -->
+- [ ] **Infrastructure & Ops** <!-- id: 22 -->
+    - [ ] Create Dockerfile and docker-compose <!-- id: 23 -->
+    - [ ] Setup CI workflow (`.github/workflows/ci.yml`) <!-- id: 24 -->
+- [ ] **Verification & Demo** <!-- id: 25 -->
+    - [ ] Create demo script (`demo/demo_run.sh`) <!-- id: 26 -->
+    - [ ] Run full system verification <!-- id: 27 -->

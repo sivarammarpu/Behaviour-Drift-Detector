@@ -1,0 +1,17 @@
+node_modules/
+dist/
+build/
+.env
+.env.local
+*.pyc
+__pycache__/
+*.pkl
+*.pth
+.DS_Store
+.vscode/
+.idea/
+demo/demo_data/*.json
+demo/models/*.pkl
+*.log
+coverage/
+.pytest_cache/

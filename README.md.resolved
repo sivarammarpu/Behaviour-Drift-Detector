@@ -1,0 +1,36 @@
+# Behaviour Drift Detector
+
+Detects multi-week personality shifts for consenting users and produces interpretable evidence and human-review workflows.
+
+## Quickstart
+
+1.  **Setup**:
+    ```bash
+    ./scripts/start_local.sh
+    ```
+    This spins up the API and demo UI with synthetic data.
+
+2.  **Generate Data**:
+    ```bash
+    python src/data/synthetic_generator.py --n_users 50 --weeks 12
+    ```
+
+3.  **Train Baseline**:
+    ```bash
+    python src/models/baseline/trainer.py --data ./synthetic/
+    ```
+
+## Architecture
+
+-   **Ingestion**: Connectors, consent middleware.
+-   **Feature Extraction**: NLP features, embedding snapshots.
+-   **Modeling**: Person-specific baseline + temporal drift detection.
+-   **Explainability**: Evidence viewer, drift explanations.
+-   **Dashboard**: React-based UI for human review.
+
+## Documentation
+
+-   [Privacy Policy](PRIVACY.md)
+-   [Ethics Guidelines](ETHICS.md)
+-   [Security Policy](SECURITY.md)
+-   [Roadmap](docs/roadmap.md)

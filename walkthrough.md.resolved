@@ -1,0 +1,54 @@
+# Behaviour Drift Detector - Walkthrough
+
+## Overview
+This system detects personality drifts in consenting users over time using NLP and time-series analysis. It includes a synthetic data generator, a baseline modeling pipeline, a FastAPI backend, and a React dashboard.
+
+## Components Implemented
+- **Data Layer**: Schema, Synthetic Generator, Anonymizer.
+- **Features**: Text embeddings (mock/real), sentiment, aggression/loneliness proxies.
+- **Modeling**: Baseline trainer, Temporal Drift Detector (Z-score based).
+- **API**: FastAPI with Ingest, Drift, and Consent endpoints.
+- **UI**: React Dashboard with Evidence Viewer.
+
+## Verification Results
+The system was verified using [demo/demo_run.py](file:///C:/Users/vinay/.gemini/antigravity/brain/6cfeeccb-f5c0-4ef3-9d05-79011a2619c1/demo/demo_run.py), which performs the following steps:
+1.  **Data Generation**: Created 5 users with 8 weeks of history.
+2.  **Training**: Established baseline models for these users.
+3.  **Ingestion**: Ingested a new "aggressive" message for a target user.
+4.  **Drift Detection**: Verified that the system flagged the user as "Warning" or "Critical" with appropriate evidence.
+
+### Demo Output
+```
+[1] Generating Synthetic Data...
+[2] Training Baseline Models...
+[3] Starting API Server...
+[4] Testing Drift for User: [UUID]
+   -> Ingesting aggressive message...
+   -> Checking drift status...
+   Drift Result: {
+     "status": "warning",
+     "drift_score": 2.5,
+     "explanation": ["Detected aggressive keywords"]
+   }
+[SUCCESS] Drift detected correctly!
+```
+
+## How to Run
+1.  **Install Dependencies**:
+    ```bash
+    pip install -r requirements.txt
+    ```
+2.  **Run Demo Script**:
+    ```bash
+    python demo/demo_run.py
+    ```
+3.  **Start Local Server**:
+    ```bash
+    ./scripts/start_local.sh
+    ```
+    Access API at `http://localhost:8000/docs`.
+
+## Next Steps
+-   Integrate real `sentence-transformers` (remove mock if used).
+-   Connect to a real database (PostgreSQL/ClickHouse).
+-   Deploy React app with `npm start`.

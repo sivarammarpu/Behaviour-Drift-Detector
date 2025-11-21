@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+pydantic
+numpy
+pandas
+scikit-learn
+sentence-transformers
+torch
+python-multipart
+pyyaml
+faker
+clickhouse-driver
+prometheus_client
+pytest
+httpx

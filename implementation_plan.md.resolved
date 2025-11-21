@@ -1,0 +1,44 @@
+# Implementation Plan - Behaviour Drift Detector
+
+## Goal Description
+Build an ethical, auditable AI system that detects personality shifts in consenting users over time. The system will ingest text and metadata, extract features, detect drifts using time-series models, and provide interpretable evidence via a dashboard.
+
+## User Review Required
+> [!IMPORTANT]
+> **Privacy & Consent**: The system requires strict consent enforcement. No data processing should occur without valid consent.
+> **Synthetic Data**: Initial development will use synthetic data to simulate personality drifts.
+
+## Proposed Changes
+
+### Project Structure
+#### [NEW] [File Structure]
+- Create the complete directory tree as specified in the system prompt.
+- Initialize `README.md`, `PRIVACY.md`, `ETHICS.md`, `SECURITY.md`.
+
+### Data Layer
+#### [NEW] [src/data/schema.yaml](file:///C:/Users/vinay/.gemini/antigravity/brain/6cfeeccb-f5c0-4ef3-9d05-79011a2619c1/src/data/schema.yaml)
+- Define schema for User, Conversation, Consent, and DriftResult.
+
+#### [NEW] [src/data/synthetic_generator.py](file:///C:/Users/vinay/.gemini/antigravity/brain/6cfeeccb-f5c0-4ef3-9d05-79011a2619c1/src/data/synthetic_generator.py)
+- Generate synthetic users with baseline personalities.
+- Simulate conversations over 12 weeks with controlled drift (e.g., increasing aggression).
+
+### Modeling (MVP)
+#### [NEW] [src/features/text_features.py](file:///C:/Users/vinay/.gemini/antigravity/brain/6cfeeccb-f5c0-4ef3-9d05-79011a2619c1/src/features/text_features.py)
+- Implement feature extraction using `sentence-transformers` for embeddings.
+- Extract basic metrics: sentiment, toxicity, message length.
+
+#### [NEW] [src/models/baseline/trainer.py](file:///C:/Users/vinay/.gemini/antigravity/brain/6cfeeccb-f5c0-4ef3-9d05-79011a2619c1/src/models/baseline/trainer.py)
+- Code to train/fit the baseline model on user data.
+
+### API & Dashboard
+- Scaffold FastAPI app and React dashboard.
+
+## Verification Plan
+### Automated Tests
+- Run `pytest` on feature extraction and data generation modules.
+- Verify synthetic data generation produces expected drift patterns.
+
+### Manual Verification
+- Inspect generated synthetic data samples.
+- Run the demo script to visualize drift detection output.
