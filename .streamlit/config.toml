@@ -1,0 +1,12 @@
+[theme]
+base = "dark"
+primaryColor = "#FFB547"
+backgroundColor = "#10211E"
+secondaryBackgroundColor = "#1D342F"
+textColor = "#EAF2EF"
+baseRadius = "0.7rem"
+font = "Sora:https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600&display=swap, sans-serif"
+headingFont = "Sora:https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600&display=swap, sans-serif"
+
+[client]
+toolbarMode = "minimal"

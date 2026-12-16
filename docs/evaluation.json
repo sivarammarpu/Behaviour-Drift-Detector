@@ -1,0 +1,42 @@
+{
+ "15 messages a week, 0% moved": {
+  "any alarm": 0.047,
+  "noticed the darker tone": 0.003,
+  "weeks until noticed (middle)": 7.0
+ },
+ "15 messages a week, 30% moved": {
+  "any alarm": 0.173,
+  "noticed the darker tone": 0.11,
+  "weeks until noticed (middle)": 8.0
+ },
+ "15 messages a week, 50% moved": {
+  "any alarm": 0.37,
+  "noticed the darker tone": 0.323,
+  "weeks until noticed (middle)": 7.0
+ },
+ "15 messages a week, 70% moved": {
+  "any alarm": 0.69,
+  "noticed the darker tone": 0.667,
+  "weeks until noticed (middle)": 6.0
+ },
+ "40 messages a week, 0% moved": {
+  "any alarm": 0.067,
+  "noticed the darker tone": 0.003,
+  "weeks until noticed (middle)": 9.0
+ },
+ "40 messages a week, 30% moved": {
+  "any alarm": 0.34,
+  "noticed the darker tone": 0.29,
+  "weeks until noticed (middle)": 7.0
+ },
+ "40 messages a week, 50% moved": {
+  "any alarm": 0.717,
+  "noticed the darker tone": 0.703,
+  "weeks until noticed (middle)": 6.0
+ },
+ "40 messages a week, 70% moved": {
+  "any alarm": 0.937,
+  "noticed the darker tone": 0.927,
+  "weeks until noticed (middle)": 5.0
+ }
+}
